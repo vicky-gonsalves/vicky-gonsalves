@@ -1,21 +1,48 @@
-# Hello World! I'm Vicky Gonsalves - Crafting Code, One Line at a Time
+## Hi, I'm Vicky Gonsalves
 
-Welcome! In the big world of coding and tech, this is my space. I'm an experienced Full-Stack Developer, skilled in JavaScript, TypeScript, and Node.js. I love building scalable solutions, promoting innovation, and supporting the open-source community.
-
-## My Current Project: [Deno Rest](https://github.com/vicky-gonsalves/deno_rest)
-
-Right now, I'm working on the [Deno Rest](https://github.com/vicky-gonsalves/deno_rest) project, an open-source framework aimed at making web app development easier. Using Deno, we're creating a strong framework to simplify building, testing, and deploying REST APIs.
-
-Deno Rest is more than just code—it's a community of developers collaborating, learning, and shaping the future of web development. Join us as we explore new possibilities.
-
-## Connect with Me
-
-Want to talk about code, contribute to Deno Rest, or just chat? Connect with me on [LinkedIn](https://www.linkedin.com/in/vickygonsalves/). You can see my professional journey and current projects there.
-
-## Support the Project
-
-Sponsorships help keep this project going. Your support can help us develop new features and improve community support. Consider becoming a sponsor by visiting the [Deno Rest Sponsor Page](https://github.com/sponsors/vicky-gonsalves).
+Full-Stack Developer focused on IoT, building smart and sustainable automation systems.
 
 ---
 
-The universe is full of possibilities. Let's explore them together.
+### About Me
+
+I work across the full stack to design and build end-to-end IoT solutions. My work combines intuitive user interfaces with custom firmware running on ESP32, Raspberry Pi, and sensor-driven systems.
+
+This allows me to build tightly integrated solutions where hardware and software work seamlessly together. My focus is on making smart technology simple, reliable, and accessible.
+
+---
+
+### What I Do
+
+* Build complete IoT systems (firmware + backend + frontend)
+* Develop dashboards for monitoring and automation
+* Design systems optimized for energy efficiency and reliability
+* Integrate sensors, devices, and cloud services into unified platforms
+
+---
+
+### Current Work
+
+I’m currently building practical, real-world IoT solutions, including:
+
+* Smart water pump controllers
+* Energy-saving home automation systems
+* Hydroponics controllers
+* Solar-powered remote CCTV monitoring
+* Small desktop robots
+
+These are connected through a single platform for monitoring, automation, and customization.
+
+---
+
+### Vision
+
+My long-term goal is to build a scalable smart ecosystem that helps people save energy, reduce water wastage, and live more sustainably.
+
+I’m also exploring AI integration to make these systems more predictive, adaptive, and intelligent, with the aim of growing this into a full-scale automation venture.
+
+---
+
+### Connect
+
+Open to collaboration on IoT, automation, and real-world system design.
