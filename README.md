@@ -22,7 +22,7 @@ Whether it's shipping a client project, releasing an open-source tool, or wiring
 
 Built under BitLogic Dynamics LLP, pdfonl9 processes files 100% client-side using JavaScript and WebAssembly. Your documents never leave your device — no uploads, no file size limits, no accounts required.
 
-**Tools available:** Merge PDF · Split PDF · Compress PDF · Organize Pages · PDF to JPG · PDF to PNG · JPG to PDF
+**Tools available:** Merge PDF · Split PDF · Compress PDF · Organize Pages · PDF to JPG · PDF to PNG · JPG to PDF· PDF to WORD· PDF to EXCEL
 
 **Tech stack:** Astro · Preact · Tailwind CSS · pdf-lib · pdf.js · Cloudflare Workers
 
