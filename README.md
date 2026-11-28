@@ -1,6 +1,6 @@
 ## Hi, I'm Vicky Gonsalves
 
-Full-Stack Developer & Founder of [BitLogic Dynamics LLP](https://bitlogicdynamics.com) — an IT consultancy help building applications, open-source tools, IoT products, and privacy-first web applications.
+Full-Stack Developer & Founder of [BitLogic Dynamics](https://bitlogicdynamics.com) — an IT consultancy help building applications, open-source tools, IoT products, and privacy-first web applications.
 
 ---
 
@@ -20,7 +20,7 @@ Whether it's shipping a client project, releasing an open-source tool, or wiring
 
 **[pdfonl9](https://pdfonl9.com)** — Free, privacy-first PDF tools that run entirely in your browser.
 
-Built under BitLogic Dynamics LLP, pdfonl9 processes files 100% client-side using JavaScript and WebAssembly. Your documents never leave your device — no uploads, no file size limits, no accounts required.
+Built under BitLogic Dynamics, pdfonl9 processes files 100% client-side using JavaScript and WebAssembly. Your documents never leave your device — no uploads, no file size limits, no accounts required.
 
 **Tools available:** Merge PDF · Split PDF · Compress PDF · Organize Pages · PDF to JPG · PDF to PNG · JPG to PDF· PDF to WORD· PDF to EXCEL
 
@@ -30,7 +30,7 @@ Built under BitLogic Dynamics LLP, pdfonl9 processes files 100% client-side usin
 
 ### What I Do
 
-- 🏢 **Founder** of [BitLogic Dynamics LLP](https://bitlogicdynamics.com) — IT consultancy, open-source tools, and product development
+- 🏢 **Founder** of [BitLogic Dynamics](https://bitlogicdynamics.com) — IT consultancy, open-source tools, and product development
 - 🌐 **Web** — Full-stack applications with a focus on performance, privacy, and clean UX
 - 🔓 **Open Source** — Building and contributing to tools that respect user privacy and empower developers
 - 🔌 **IoT** — Complete systems from firmware to cloud (ESP32, Raspberry Pi, sensors)
