@@ -1,6 +1,6 @@
 ## Hi, I'm Vicky Gonsalves
 
-Full-Stack Developer & Founder of [BitLogic Dynamics](https://bitlogicdynamics.com) — an IT consultancy help building applications, open-source tools, IoT products, and privacy-first web applications.
+Full-Stack Developer & Founder of [BitLogic Dynamics](https://bitlogicdynamics.com) — an IT consultancy helping build applications, open-source tools, IoT products, and privacy-first web applications.
 
 ---
 
@@ -12,7 +12,27 @@ Whether it's shipping a client project, releasing an open-source tool, or wiring
 
 ---
 
-### Featured Project
+### Featured Projects
+
+<a href="https://gamezorion.com">
+  <img src="https://img.shields.io/badge/GameZOrion-Browser%20Games-8B5CF6?style=for-the-badge&logo=gamepad&logoColor=white" alt="GameZOrion" />
+</a>
+
+**[GameZOrion](https://gamezorion.com)** — A micro gaming platform of small, beautifully crafted browser games. Instant to play, no install.
+
+<img width="720" height="405" alt="gamezorion" src="https://github.com/user-attachments/assets/ba435fbe-0661-43b8-aa54-d984ac95396f" />
+
+Built under BitLogic Dynamics, GameZOrion pairs original puzzle and arcade games with real-physics tables and live multiplayer. Every game has multiplayer: quick match or private rooms with invite codes, where everyone plays the same seeded game at the same moment and finishes are verified on the server.
+
+**Games include:** Pool & Snooker · Carrom · Chess · Ludo · Sudoku · Reversi · Mahjong · Snake · Glyph · Flux · Circuit · Lumen · Ridge · and more
+
+**Highlights:** Live races for 2–6 players · Server-verified scores & leaderboards · Physics modelled on measured real-world values · Light & dark themes · Touch-friendly on mobile
+
+<p align="center"><a href="https://gamezorion.com"><img src="assets/gamezorion.gif" alt="Tour of GameZOrion: the home page, the game library, 8-Ball Pool and Chess" width="720" /></a></p>
+
+**Tech stack:** Next.js · React · TypeScript · Cloudflare Workers · Durable Objects · D1
+
+<br />
 
 <a href="https://pdfonl9.com">
   <img src="https://img.shields.io/badge/pdfonl9-Free%20PDF%20Tools-3B82F6?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik02IDJhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWOGwtNi02SDZ6bTcgMXY1aDVNOCAxM2g4djJIOHptMC00aDR2Mkg4eiIvPjwvc3ZnPg==&logoColor=white" alt="pdfonl9" />
@@ -20,9 +40,13 @@ Whether it's shipping a client project, releasing an open-source tool, or wiring
 
 **[pdfonl9](https://pdfonl9.com)** — Free, privacy-first PDF tools that run entirely in your browser.
 
+<img width="720" height="405" alt="pdfonl9" src="https://github.com/user-attachments/assets/06c8c8f9-62d4-44ba-9f86-a231d5ed56e5" />
+
 Built under BitLogic Dynamics, pdfonl9 processes files 100% client-side using JavaScript and WebAssembly. Your documents never leave your device — no uploads, no file size limits, no accounts required.
 
-**Tools available:** Merge PDF · Split PDF · Compress PDF · Organize Pages · PDF to JPG · PDF to PNG · JPG to PDF· PDF to WORD· PDF to EXCEL
+**Tools available:** Merge PDF · Split PDF · Compress PDF · Organize Pages · PDF to JPG · PDF to PNG · JPG to PDF · PDF to Word · PDF to Excel
+
+<p align="center"><a href="https://pdfonl9.com"><img src="assets/pdfonl9.gif" alt="Tour of pdfonl9: the home page, the tool list and the Merge PDF tool" width="720" /></a></p>
 
 **Tech stack:** Astro · Preact · Tailwind CSS · pdf-lib · pdf.js · Cloudflare Workers
 
@@ -32,6 +56,7 @@ Built under BitLogic Dynamics, pdfonl9 processes files 100% client-side using Ja
 
 - 🏢 **Founder** of [BitLogic Dynamics](https://bitlogicdynamics.com) — IT consultancy, open-source tools, and product development
 - 🌐 **Web** — Full-stack applications with a focus on performance, privacy, and clean UX
+- 🎮 **Games** — Real-time multiplayer browser games with deterministic, server-verified gameplay
 - 🔓 **Open Source** — Building and contributing to tools that respect user privacy and empower developers
 - 🔌 **IoT** — Complete systems from firmware to cloud (ESP32, Raspberry Pi, sensors)
 - 💼 **Consultancy** — Helping businesses architect and ship reliable software solutions
@@ -43,7 +68,8 @@ Built under BitLogic Dynamics, pdfonl9 processes files 100% client-side using Ja
 
 I'm currently building practical, real-world solutions across multiple fronts:
 
-**Open Source & Web Tools (BitLogic Dynamics)**
+**Products & Web Tools (BitLogic Dynamics)**
+- [GameZOrion](https://gamezorion.com) — Micro gaming platform with live multiplayer
 - [pdfonl9](https://pdfonl9.com) — Privacy-first PDF toolkit used globally
 
 **IT Consultancy**
@@ -70,4 +96,4 @@ I'm also exploring AI integration to make these systems more predictive, adaptiv
 
 ### Connect
 
-Open to collaboration on open-source projects, IT consulting, IoT, automation, and real-world system design.
+Open to collaboration on open-source projects, IT consulting, IoT, automation, game development, and real-world system design.
